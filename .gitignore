@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Cache directories built at runtime by every approach (DINOv2 features,
+# ORB descriptors, VLAD codebooks, keyframe pickles, graph pickles, etc.)
+# These are large (>100MB) and re-computed automatically on first run.
+source/**/cache/
+cache/
+
+# Game runtime assets that are auto-downloaded into approach data/ folders
+# (maze.json, models/, save/, textures/). Not part of the player code.
+source/approach3/data/
+source/approach4/data/
+
+# Logs / temp
+*.log
+startup.json
+
+# Archives (the original .zip is too large for GitHub anyway)
+*.zip
+
+# Optional: uncomment to keep image data out of git entirely
+# data/exploration_data/
+# data/exploration_data_subsampled/
+# data/exploration_data_midterm/
